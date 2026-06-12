@@ -22,10 +22,12 @@ Partial Class Form1
     'Do not modify it using the code editor.
     <System.Diagnostics.DebuggerStepThrough()> _
     Private Sub InitializeComponent()
+        Me.components = New System.ComponentModel.Container()
         Me.down = New System.Windows.Forms.Button()
         Me.up = New System.Windows.Forms.Button()
         Me.right = New System.Windows.Forms.Button()
         Me.left = New System.Windows.Forms.Button()
+        Me.Timer1 = New System.Windows.Forms.Timer(Me.components)
         Me.SuspendLayout()
         '
         'down
@@ -83,4 +85,5 @@ Partial Class Form1
     Friend WithEvents up As Button
     Friend WithEvents right As Button
     Friend WithEvents left As Button
+    Friend WithEvents Timer1 As Timer
 End Class
